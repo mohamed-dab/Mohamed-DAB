@@ -47,7 +47,7 @@ Multi-sensor (pH, EC, DHT22) automated dosing system on ESP32 with Node-RED dash
 Electrical Engineering Degree — Sept. 2024 – Present
 
 **Preparatory Institute for Engineering Studies of Nabeul (IPEIN)**  
-Preparatory Cycle (PC) — Sept. 2021 – May 2024
+Preparatory Cycle (PC) —   2021 – 2023
 
 ---
 
