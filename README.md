@@ -1,67 +1,63 @@
+# Bonjour, je suis Mohamed DAB 👋
 
-# Mohamed DAB
-### Electrical Engineering Student | Embedded Systems & R&D
+**Élève-ingénieur en génie électrique (Bac+5) à l'ENSIT, Tunis — spécialité Systèmes Électriques.**
+Je relie l'énergie électrique, la commande et le logiciel : réseaux électriques, électronique de puissance, systèmes embarqués STM32 et simulation électromagnétique.
 
-📍 Tunis, Tunisia  
-📧 mohamedllldab@gmail.com  
-📱 +216 20 278 978  
-🔗 [LinkedIn](https://linkedin.com/in/mohamed-dab-049032384) · [GitHub](https://github.com/mohamed-dab)
+> 🎯 **Je recherche un stage de fin d'études (PFE) de 6 mois en France à partir du 1er février 2027**
+> — systèmes électriques, électronique de puissance, embarqué ou simulation. Mobile partout en France.
 
----
-
-## 👋 About Me
-
-Final-year Electrical Engineering student at **ENSIT** (National School of Engineering of Tunis), specializing in embedded systems, R&D, and applied computer vision. Hands-on experience across STM32/ESP32 firmware, electromagnetic simulation automation, and IoT systems. Currently seeking a **final-year engineering internship (PFE)** in Embedded Systems, R&D, Automation, or Applied AI.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed%20DAB-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-dab-049032384)
+[![Email](https://img.shields.io/badge/Email-mohamedllldab%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:mohamedllldab@gmail.com)
 
 ---
 
-## 🛠️ Skills
+## 🚀 Projets
 
-**Programming:** `C` `C++` `C#` `Python` `VHDL`  
-**Embedded & Automation:** `STM32` `ESP32` `ESP8285` `FPGA` `Jetson Nano` `Embedded Linux` `RTOS`  
-**Tools:** `MATLAB/Simulink` `KiCad` `Autodesk Inventor` `EMWorks` `STM32CubeMX` `Keil` `Git`  
-**Communication Protocols:** `USART/UART` `SPI` `I2C` `LoRa`  
-**Data & Vision:** `OpenCV` `Data Analysis` `Node-RED`
+### Drone quadrirotor et station sol — PFA2 (2025–2026, en binôme)
+Contrôleur de vol sur **STM32F407** : modélisation Newton-Euler, fusion IMU par **filtre de Madgwick**, 3 régulateurs **PID** à 500 Hz, commande des ESC en PWM. Application **Android** de pilotage et de télémétrie (joysticks, horizon artificiel, carte, batterie) reliée au drone en Wi-Fi/TCP via un ESP8285.
+[`STMdrone`](https://github.com/mohamed-dab/STMdrone) · [`Drone_GSC1`](https://github.com/mohamed-dab/Drone_GSC1) · [`Madgwick`](https://github.com/mohamed-dab/Madgwick) · [`MPU6050-LIB`](https://github.com/mohamed-dab/MPU6050-LIB)
+`C` `STM32 HAL` `Java` `Android` `PID` `Fusion de capteurs`
 
----
+### Robot mobile IoT — STM32F4 en registres
+Robot piloté en Bluetooth, programmé **sans HAL** : ADC 3 voies par DMA déclenché par timer, PWM 4 canaux, réception USART par interruptions RXNE/IDLE, capteur de température I2C, publication des mesures sur **ThingSpeak** et en **MQTT** via un ESP32.
+[`Robot-pilot-par-bluetooth`](https://github.com/mohamed-dab/Robot-pilot-par-bluetooth)
+`C bare-metal` `DMA` `ADC` `PWM` `MQTT` `Bluetooth`
 
-## 🚀 Featured Projects
+### ShellSplit — stage R&D chez EMWorks (été 2026)
+Plugin pour un logiciel de simulation électromagnétique qui découpe un conducteur en couches concentriques calculées à partir de l'**épaisseur de peau** (δ, 2δ, 3δ) pour affiner le maillage, validé en simulation AC sur un condensateur haute puissance. Plugins dynamiques pour EMWorks Studio et prototype « image vers CAO » (WPF/MVVM, OpenCV). *Code propriétaire, non publié.*
+`C#` `.NET` `API Autodesk Inventor` `Simulation électromagnétique`
 
-### 🔹 STMdrone — Quadcopter & Ground Control Station
-Real-time flight-control platform built with a teammate. STM32F407 running a 500 Hz Madgwick-filtered PID stabilization loop, custom Android GCS app (Java) with live telemetry and virtual joysticks, and a WiFi/TCP bridge via ESP8285 (50–100 ms latency).  
-`STM32` `C` `Android` `Java` `PID Control` `Sensor Fusion`
-
-### 🔹 EMWorks Plugin Suite — ABBK Physic Works
-Suite of C# plugins for electromagnetic CAD automation: AI/vision-assisted geometry detection (OpenCV + WPF), automated shell-layer segmentation for skin-effect simulation, and a dynamic plugin-loading architecture for EMWorks Studio.  
-`C#` `.NET` `OpenCV` `Autodesk Inventor API` `COM`
-
-### 🔹 Smart Hydroponic Automation System
-Multi-sensor (pH, EC, DHT22) automated dosing system on ESP32 with Node-RED dashboards, reducing manual operator interventions by 80%.  
-`ESP32` `Node-RED` `IoT` `Automation`
+### Autres projets
+- **Système hydroponique connecté** — ESP32, capteurs pH, DHT11, LDR et niveau, commande automatique ou manuelle, application web.
+- **Détection de maladies de la fraise** — fine-tuning de YOLOv8s sur 6 classes : 96,2 % de mAP@0,5 sur 743 images de test.
+- **Études de systèmes électriques** — répartition de charge et déclenchements sur réseau IEEE 14 nœuds (PSS®E), lignes de 150 et 300 km, transport HVDC VSC, parc éolien de 480 MW (RETScreen).
 
 ---
 
-## 🎓 Education
+## 🛠️ Compétences
 
-**National School of Engineering of Tunis (ENSIT)**  
-Electrical Engineering Degree — Sept. 2024 – Present
-
-**Preparatory Institute for Engineering Studies of Nabeul (IPEIN)**  
-Preparatory Cycle (PC) —   2021 – 2023
-
----
-
-## 💼 Experience
-
-- **ABBK Physic Works** — R&D Intern (Jun–Aug 2026)
-- **STEG** (Tunisian Electricity & Gas Company) — Summer Intern (Jul–Aug 2025)
+| Domaine | Outils et notions |
+|---|---|
+| Réseaux électriques | PSS®E (load flow, IEEE 14 nœuds, déclenchements), lignes longues, postes MT/BT et protections |
+| HVDC et électronique de puissance | postes VSC, régulation P/Q, STATCOM, variateurs, MATLAB/Simulink |
+| Machines et automatisme | machine synchrone autopilotée, servomoteurs, XRelais, TIA Portal, AutoCAD, SEE Electrical |
+| Énergies renouvelables | photovoltaïque (I(V), MPPT, PVGIS), éolien (RETScreen) |
+| Systèmes embarqués | STM32 (HAL et registres), ESP32, Arduino, I2C, SPI, UART, PWM, ADC, DMA, MQTT |
+| Programmation | C, C#/.NET (WPF), Java, Python, Git |
+| CAO et simulation | EMWorks, Autodesk Inventor, SolidWorks |
 
 ---
 
-## 🌐 Languages
+## 💼 Expérience
 
-English (Fluent) · French (Fluent) 
+- **ABBK / EMWorks** — stage ingénieur R&D logiciel · juin – août 2026 · Tataouine
+- **STEG** (Société Tunisienne de l'Électricité et du Gaz) — stage · juillet – août 2025 · postes MT/BT 30 kV / 420 V, protections, centrale photovoltaïque raccordée
 
----
+## 🎓 Formation
 
-📩 Open to relocation — currently reaching for a final-year internship (PFE). Feel free to connect!
+- **ENSIT** — cycle ingénieur en génie électrique, spécialité Systèmes Électriques · 2024 – en cours
+- **IPEI Nabeul** — cycle préparatoire physique-chimie · 2021 – 2024
+
+## 🌐 Langues
+
+Arabe (langue maternelle) · Français (courant) · Anglais (courant)
